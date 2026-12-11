@@ -1,0 +1,6 @@
+{
+  "name": "Ayora",
+  "description": "Flagship local Hi-Res music player with 32-bit float PCM DSP, Frosted Glass & AMOLED themes, multi-queues, interactive waveform scrub, synced lyrics with Tap-to-Sync, Sonic Adventure mood-bridge playlists, tag editor, and experimental Dual-Output sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

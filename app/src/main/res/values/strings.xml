@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Ayora</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_now_playing">Now Playing</string>
+    <string name="nav_library">Library</string>
+    <string name="nav_audio_sync">Audio &amp; EQ</string>
+    <string name="nav_wrapped">Wrapped</string>
+    <string name="nav_sonic_lab">Sonic Lab</string>
+    <string name="widget_description">Ayora local Hi-Res playback controls</string>
+    <string name="notification_channel_playback">Ayora Audio Playback</string>
+    <string name="permission_audio_rationale">Ayora scans your local music library using scoped Android audio access. Built-in studio reference tracks are ready anytime.</string>
+    <string name="permission_mic_rationale">Microphone access is used locally for Room EQ calibration and optional Dual-Output acoustic sync.</string>
+</resources>
